@@ -12,7 +12,7 @@ If you're considering any significant change, we recommend proposing and discuss
 
 ## Sign the Contributor License Agreement
 
-If you have not previously done so, please print out and sign the [Logo Business Solutions Individual Contribution License Agreement form (LBS ICLA)] (http://tedam.org/LBSICLAv1.pdf).  Note that emailing/postal mailing a signed copy to the project [Coordinator](mailto:coord@tedam.org) is necessary. Upon receiving the form LBS will grant you necessary permissions on the GitHub system.  
+If you have not previously done so, please print out and sign the [Logo Business Solutions Individual Contribution License Agreement form (LBS ICLA)](http://tedam.org/LBSICLAv1.pdf).  Note that emailing/postal mailing a signed copy to the project [Coordinator](mailto:coord@tedam.org) is necessary. Upon receiving the form LBS will grant you necessary permissions on the GitHub system.  
 
 When you've completed LBS ICLA submission, simply add the following in a comment on your pull request:
 
