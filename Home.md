@@ -1,1 +1,2 @@
-Welcome to the tedam wiki!
+Welcome to the TEDAM wiki!
+
