@@ -68,13 +68,13 @@ package ...;
 
 ## Update Apache license header to modified files as necessary
 
-Always check the date range in the license header.  For example, if you've modified a file in 2012 whose header still reads
+Always check the date range in the license header.  For example, if you've modified a file in 2018 whose header still reads
 
 ```java
- * Copyright 2002-2011 the original author or authors.
+ * Copyright 2014-2017 the original author or authors.
 ```
 
-then be sure to update it to 2012 appropriately
+then be sure to update it to 2018 appropriately
 
 ```java
  * Copyright 2002-2012 the original author or authors.
