@@ -1,4 +1,4 @@
-**Note:** Before installation check for the prerequisites.
+**Note:** Before installation check for the prerequisites. [Prerequisites](https://github.com/logobs/tedam/wiki/Prerequisites)
 
 Clone all repository from git.
 
