@@ -16,14 +16,14 @@ hibernate.tedamdb.connection.dataSourceClassName = com.mysql.jdbc.jdbc2.optional
 You can edit to according mail information. The following conf file contains information according to gmail.
 
 #### sample mail.properties config
-
+...
 mail.smtp.auth =true<br/>
 mail.smtp.starttls.enable =true<br/>
 mail.smtp.host =smtp.gmail.com<br/>
 mail.smtp.port =587<br/>
 username =youremailaddress<br/>
 password =yourpassword<br/>
-
+...
 First, you should run below command in Tedam-rest project folder to install dependency to local repository.<br>
 `mvn clean install`<br>
 Secondly, you should run below command in Tedam-core project folder to install dependency to local repository.<br> 
