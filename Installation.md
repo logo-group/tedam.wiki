@@ -1,29 +1,30 @@
+**Note:** Before installation check for the prerequisites.
+
 Clone all repository from git.
 
-Edit database data in "config-sample" file and then change file name to "config".
+Edit "config.properties" with database access information and rename the file with "config.properties".
 
 #### sample MySQL config
 
-hibernate.tedamdb.connection.url = jdbc:mysql://databaseHost:3306/databaseName?characterEncoding=UTF-8
-hibernate.tedamdb.connection.username = username
-hibernate.tedamdb.connection.password = password
-hibernate.tedamdb.connection.ddlMode = update
-hibernate.tedamdb.connection.showSql = true
-hibernate.tedamdb.connection.driverClassName = com.mysql.jdbc.Driver
-hibernate.tedamdb.connection.dialect = org.hibernate.dialect.MySQL5InnoDBDialect
-hibernate.tedamdb.connection.dataSourceClassName = com.mysql.jdbc.jdbc2.optional.MysqlDataSource
+>hibernate.tedamdb.connection.url = jdbc:mysql://databaseHost:3306/databaseName?characterEncoding=UTF-8<br>
+>hibernate.tedamdb.connection.username = username<br>
+>hibernate.tedamdb.connection.password = password<br>
+>hibernate.tedamdb.connection.ddlMode = update<br>
+>hibernate.tedamdb.connection.showSql = true<br>
+>hibernate.tedamdb.connection.driverClassName = com.mysql.jdbc.Driver<br>
+>hibernate.tedamdb.connection.dialect = org.hibernate.dialect.MySQL5InnoDBDialect<br>
+>hibernate.tedamdb.connection.dataSourceClassName = com.mysql.jdbc.jdbc2.optional.MysqlDataSource<br>
 
-You can edit to according mail information. The following conf file contains information according to gmail.
+TEDAM has mail sending feature. "mail.properties" is used for mail settings. Mail sending configuration is optional.
+sample mail.properties config
 
-#### sample mail.properties config
-...
-mail.smtp.auth =true<br/>
-mail.smtp.starttls.enable =true<br/>
-mail.smtp.host =smtp.gmail.com<br/>
-mail.smtp.port =587<br/>
-username =youremailaddress<br/>
-password =yourpassword<br/>
-...
+>mail.smtp.auth =true<br/>
+>mail.smtp.starttls.enable =true<br/>
+>mail.smtp.host =smtp.gmail.com<br/>
+>mail.smtp.port =587<br/>
+>username =youremailaddress<br/>
+>password =yourpassword<br/>
+
 First, you should run below command in Tedam-rest project folder to install dependency to local repository.<br>
 `mvn clean install`<br>
 Secondly, you should run below command in Tedam-core project folder to install dependency to local repository.<br> 
@@ -34,14 +35,14 @@ Then, you should run below command in Tedam-manager, Tedam-face and Tedam-agent 
 After that, you need to deploy released Tedam-Face WAR file with Tomcat(or any application server)<br>
 [How To Deploy War File in Tomcat](https://tomcat.apache.org/tomcat-8.0-doc/deployer-howto.html) <br>
 
-To run agent:<br>
+**Tedam-agent running**<br>
 Go to released Tedam-Agent jar file path and run below command.<br>
 `java -jar TEDAM-Agent.jar`<br>
 
-To run manager:<br>
+**Tedam-manager running**<br>
 Go to released Tedam-Manager.jar file path and run below command.<br>
 `java -jar Tedam-Manager.jar`
 
-For Snapshot-generator installation:
+**Snapshot-generator**
 
-Click the Customize and control Google chrome icon in the upper right area of our browser screen. More tools ---> Extensions selected. Click the Load unpacked button in the upper left area of our browser screen. Select snapshot file from pop-up window 
+Snapshot-Generator is a Chrome plug-in that allows you to take screenshots for automation with Tedamface in web products. It can be installed as an add-on via the Chrome browser. [Snapshot-Generator Configuration](https://github.com/logobs/tedam-snapshot-generator)
