@@ -25,11 +25,11 @@ sample mail.properties config
 >username =youremailaddress<br/>
 >password =yourpassword<br/>
 
-First, you should run below command in Tedam-rest project folder to install dependency to local repository.<br>
+First, you should run to command below in Tedam-rest project folder to install dependency to local repository.<br>
 `mvn clean install`<br>
-Secondly, you should run below command in Tedam-core project folder to install dependency to local repository.<br> 
+Secondly, you should run to command below in Tedam-core project folder to install dependency to local repository.<br> 
 `mvn clean install`<br>
-Then, you should run below command in Tedam-manager, Tedam-face and Tedam-agent project folder to release JAR or WAR files.<br>
+Then, you should run to command below in Tedam-manager, Tedam-face and Tedam-agent project folder to release JAR or WAR files.<br>
 `mvn clean install`<br>
 
 After that, you need to deploy released Tedam-Face WAR file with Tomcat(or any application server)<br>
