@@ -25,22 +25,22 @@ sample mail.properties config
 >username =youremailaddress<br/>
 >password =yourpassword<br/>
 
-First, you should run to command below in Tedam-rest project folder to install dependency to local repository.<br>
+First, you should run the command below in Tedam-rest project folder to install dependency to local repository.<br>
 `mvn clean install`<br>
-Secondly, you should run to command below in Tedam-core project folder to install dependency to local repository.<br> 
+Secondly, you should run the command below in Tedam-core project folder to install dependency to local repository.<br> 
 `mvn clean install`<br>
-Then, you should run to command below in Tedam-manager, Tedam-face and Tedam-agent project folder to release JAR or WAR files.<br>
+Then, you should run the command below in Tedam-manager, Tedam-face and Tedam-agent project folder to release JAR or WAR files.<br>
 `mvn clean install`<br>
 
 After that, you need to deploy released Tedam-Face WAR file with Tomcat(or any application server)<br>
 [How To Deploy War File in Tomcat](https://tomcat.apache.org/tomcat-8.0-doc/deployer-howto.html) <br>
 
 **Tedam-agent running**<br>
-Go to released Tedam-Agent jar file path and run below command.<br>
+Go to released Tedam-Agent jar file path and run the command below.<br>
 `java -jar TEDAM-Agent.jar`<br>
 
 **Tedam-manager running**<br>
-Go to released Tedam-Manager.jar file path and run below command.<br>
+Go to released Tedam-Manager.jar file path and run the command below.<br>
 `java -jar Tedam-Manager.jar`
 
 **Snapshot-generator**
