@@ -1,4 +1,4 @@
-**Note:** Before installation check for the prerequisites. [Prerequisites](https://github.com/logobs/tedam/wiki/Prerequisites)
+**Note:** Before installation check for the [prerequisites](https://github.com/logobs/tedam/wiki/Prerequisites)
 
 Clone all repositories from git.
 
@@ -26,23 +26,32 @@ sample mail.properties config
 >password =yourpassword<br/>
 
 First, you should run the command below in Tedam-rest project folder to install dependency to local repository.<br>
-`mvn clean install`<br>
+```
+mvn clean install
+```
+
 Secondly, you should run the command below in Tedam-core project folder to install dependency to local repository.<br> 
-`mvn clean install`<br>
+```
+mvn clean install
+```
 Then, you should run the command below in Tedam-manager, Tedam-face and Tedam-agent project folder to release JAR or WAR files.<br>
-`mvn clean install`<br>
+```
+mvn clean install
+```
 
 After that, you need to deploy released Tedam-Face WAR file with Tomcat(or any application server)<br>
 [How To Deploy War File in Tomcat](https://tomcat.apache.org/tomcat-8.0-doc/deployer-howto.html) <br>
 
 **Tedam-agent running**<br>
 Go to released Tedam-Agent jar file path and run the command below.<br>
-`java -jar TEDAM-Agent.jar`<br>
-
+```
+java -jar TEDAM-Agent.jar
+```
 **Tedam-manager running**<br>
 Go to released Tedam-Manager.jar file path and run the command below.<br>
-`java -jar Tedam-Manager.jar`
-
+```
+java -jar Tedam-Manager.jar
+```
 **Snapshot-generator**
 
 Snapshot-Generator is a Chrome plug-in that allows you to take screenshots for automation with Tedamface in web products. It can be installed as an add-on via the Chrome browser. [Snapshot-Generator Configuration](https://github.com/logobs/tedam-snapshot-generator)
