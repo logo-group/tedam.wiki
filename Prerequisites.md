@@ -1,7 +1,7 @@
-Tomcat (http://tomcat.apache.org/)
+1. Tomcat [Download](http://tomcat.apache.org/)
 
-MySQL (https://dev.mysql.com/downloads/mysql/5.6.html#downloads)
+2. MySQL [Download](https://dev.mysql.com/downloads/mysql/5.6.html#downloads)
 
-Maven (https://maven.apache.org/download.cgi)
+3. Maven [Download](https://maven.apache.org/download.cgi)
 
-Java
+4. Java
