@@ -1,6 +1,6 @@
 **Note:** Before installation check for the prerequisites. [Prerequisites](https://github.com/logobs/tedam/wiki/Prerequisites)
 
-Clone all repository from git.
+Clone all repositories from git.
 
 Edit "config.properties" with database access information and rename the file with "config.properties".
 
