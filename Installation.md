@@ -5,7 +5,7 @@
 
 * [Maven](https://maven.apache.org/download.cgi)
 
-* Java
+* [Java](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 Clone all repositories from git.
 
