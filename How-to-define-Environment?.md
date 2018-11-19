@@ -16,7 +16,7 @@ The parameters required for this jar file to work:
 ```
 ### What is the Job Parameter?
 When we look at the these parameters, there are two types of parameters. The parameters which start with **#** are pre-defined parameters that are in TEDAM. The parameters which start with **$** are the parameters that the user wants to generate different parameters for each job. These are called **"Job Parameters"** in TEDAM.
-## What is the Environment?
+### What is the Environment?
 These are the “job parameter” groups of values selected by the user for each job.<br>
 For example, **“chrome test”** environment can be defined with values ``"browser:chrome, url:test.logo.com.tr, version:1.3, timeRecording:true"`` ; also **“ie test”**  environment can be defined with ``"browser:ie, url:test.logo.com.tr, version:1.3, timeRecording:true"`` values.<br>
 The user can run any application with desired parameters through dynamic structure of the environment logic.
