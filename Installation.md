@@ -61,4 +61,4 @@ java -jar Tedam-Manager.jar
 ```
 **Snapshot-generator**
 
-Snapshot-Generator is a Chrome plug-in that allows you to take screenshots for automation with Tedamface in web products. It can be installed as an add-on via the Chrome browser. [Snapshot-Generator Configuration](https://github.com/logobs/tedam-snapshot-generator)
+Snapshot-Generator is a Chrome plug-in that allows you to take screenshots for automation with Tedamface in web products. It can be installed as an add-on via the Chrome browser. [Click](https://github.com/logobs/tedam-snapshot-generator) here to learn about taking snapshot.
