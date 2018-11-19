@@ -1,4 +1,4 @@
-You should know to the **job parameter** and **client command** before define environment.
+You should know the **job parameter** and **client command** before define environment.
 
  A sample **"client command"** used in WEB products is shown follow:
 
