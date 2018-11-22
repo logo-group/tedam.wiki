@@ -1,3 +1,19 @@
+**Alternative1:**<br>
+.jar and .war files are downloaded.<br>
+Selenium jar file is copied to the corresponding location.<br>
+The config file of TedamManager.jar is edited.<br>
+**-Running Tedam Manager**<br>
+Go to released Tedam-Manager.jar file path and run the command below.<br>
+```
+java -jar Tedam-Manager.jar
+```
+
+**-Running Tedam Agent**<br>
+Go to released Tedam-Agent jar file path and run the command below.<br>
+```
+java -jar TEDAM-Agent.jar
+```
+**Alternative2:**<br>
 **Note:** Before installation check for the prerequisites.
 * [Tomcat](http://tomcat.apache.org/)
 
