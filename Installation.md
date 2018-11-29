@@ -1,15 +1,18 @@
-**Alternative1:**<br>
-.jar and .war files are downloaded.<br>
-Selenium jar file is copied to the corresponding location.<br>
-The config file of TedamManager.jar is edited.<br>
+**Prerequisites**<br>
+* You need Java Runtime JRE7 or higher
+ 
+**Alternative 1:**<br>
+Download .jar files from [https://github.com/logobs/tedam-manager/releases](https://github.com/logobs/tedam-manager/releases) <br>
+Copy Selenium jar file to the corresponding location:<br>
+Edit config file of TedamManager.jar at ... <br>
 **-Running Tedam Manager**<br>
-Go to released Tedam-Manager.jar file path and run the command below.<br>
+Go to the folder containing Tedam-Manager.jar file and run the command below.<br>
 ```
 java -jar Tedam-Manager.jar
 ```
 
 **-Running Tedam Agent**<br>
-Go to released Tedam-Agent jar file path and run the command below.<br>
+Go to the folder containing Tedam-Agent jar file and run the command below.<br>
 ```
 java -jar TEDAM-Agent.jar
 ```
