@@ -3,7 +3,7 @@
  
 **Alternative 1:**<br>
 Download .jar files from [https://github.com/logobs/tedam-manager/releases](https://github.com/logobs/tedam-manager/releases) <br>
-Copy Selenium jar file to the corresponding location:<br>
+Copy [Selenium jar](https://github.com/logobs/tedam-selenium/releases)file to the corresponding location:<br>
 Edit config file of TedamManager.jar at ... <br>
 **-Running Tedam Manager**<br>
 Go to the folder containing Tedam-Manager.jar file and run the command below.<br>
